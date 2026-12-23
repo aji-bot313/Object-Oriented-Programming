@@ -1,6 +1,6 @@
 
 ## How to Run
-1. Extract `MiniLibraryApp_Fixed.zip`.
+1. Extract `MiniLibraryApp_.zip`.
 2. Copy your `mysql-connector-j-*.jar` file into the `MiniLibraryApp` folder.
 3. Start **MySQL** (in XAMPP/Laragon) and import **`mini_library.sql`** via phpMyAdmin (`http://localhost/phpmyadmin`).
 4. Double-click **`run.bat`** (Windows), or run in terminal:
